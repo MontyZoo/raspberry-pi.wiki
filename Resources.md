@@ -8,5 +8,8 @@
 * Installers: https://bintray.com/tigervnc/stable/tigervnc/1.7.1
 
 ## Commands
-* ifconfig      Network interface
-* sudo raspi-config       Show configuration screen
+
+* **ifconfig**  Network interface
+* **sudo raspi-config**
+***
+       Show configuration screen
