@@ -9,5 +9,7 @@ nvm --version
 **Reference:** https://github.com/creationix/nvm#install-script
 
 ## Install Node.js and Node Package Manager (NPM)
-`nvm install 6`
-Check https://nodejs.org for latest node verion
+```
+nvm install 6
+```
+Check https://nodejs.org for latest node version
